@@ -1,0 +1,44 @@
+[
+  {
+    "userToolCustomId": "91f8334c-69ae-4f1e-8adb-31a6a43b755d",
+    "codeName": "listRecords",
+    "hookType": "query",
+    "description": "Đọc danh sách bản ghi từ các bảng Dynamic Table (teams, users, team_members, kanban_tasks, comments, task_activity, labels, task_labels, attachments)"
+  },
+  {
+    "userToolCustomId": "444fcdb3-e114-49e1-9ded-731ea8a412f5",
+    "codeName": "countRecords",
+    "hookType": "query",
+    "description": "Đếm số lượng bản ghi theo bộ lọc"
+  },
+  {
+    "userToolCustomId": "df9148d4-a72a-42c3-9ef2-dcb454ec2eeb",
+    "codeName": "createRecords",
+    "hookType": "mutation",
+    "description": "Tạo bản ghi mới vào bảng Dynamic Table"
+  },
+  {
+    "userToolCustomId": "638dd8c0-7a30-4102-9d12-f96862973f4d",
+    "codeName": "updateRecords",
+    "hookType": "mutation",
+    "description": "Cập nhật bản ghi trong bảng Dynamic Table"
+  },
+  {
+    "userToolCustomId": "41feafa2-af7c-49bd-8ebe-87979936c066",
+    "codeName": "deleteByFilter",
+    "hookType": "mutation",
+    "description": "Xóa bản ghi theo bộ lọc"
+  },
+  {
+    "userToolCustomId": "b212a6ad-8f8f-45b1-b753-4837c1a90244",
+    "codeName": "linkRecordsBulk",
+    "hookType": "mutation",
+    "description": "Liên kết khóa ngoại giữa các bảng (relation)"
+  },
+  {
+    "userToolCustomId": "895d5f54-c911-4d1b-a6dc-88c9ac7496b4",
+    "codeName": "unlinkRecordsBulk",
+    "hookType": "mutation",
+    "description": "Hủy liên kết khóa ngoại giữa các bảng (relation)"
+  }
+]

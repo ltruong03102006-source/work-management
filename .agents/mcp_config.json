@@ -1,0 +1,22 @@
+{
+  "mcpServers": {
+    "RedAI_App_Builder_Local": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@redonvn/redai-mcp-bridge",
+        "https://app.redai.vn/api/v1/mcp/dmcp_USER_545470ede4_mxe2c4rd",
+        "dmcp_eyJ3b3Jrc3BhY2VJZCI6ImMwYzkxMzk0LWE5MDAtNDkxYi1iM2Y1LTMyZDQ3NTAxNzk4NCIsImJhc2VJZCI6ImQ1NzQ2OGVhLWNmZTItNDhiMS1iMTgxLTEwZGVhZTlkOTUxMiIsInJhbmRvbSI6IjQ4MGNmMGQwMmVmNjIxZmMwZmY0N2JiNTM3N2ZlZmI1MWZkOTMwZDBjNWVjOWY4ZiJ9"
+      ]
+    },
+    "RedAI_Module_Database": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@redonvn/redai-mcp-bridge",
+        "https://app.redai.vn/api/v1/mcp/dmcp_USER_545470ede4_mxe32a28",
+        "dmcp_eyJ3b3Jrc3BhY2VJZCI6ImMwYzkxMzk0LWE5MDAtNDkxYi1iM2Y1LTMyZDQ3NTAxNzk4NCIsImJhc2VJZCI6ImQ1NzQ2OGVhLWNmZTItNDhiMS1iMTgxLTEwZGVhZTlkOTUxMiIsInJhbmRvbSI6ImFjOGFjZTc4YmRmZGZkYjQ3YmNjNDVlNGU3MGY0OTRiNGMyYzEwMjQ2ZGJlYmI2ZSJ9"
+      ]
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "app": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@redonvn/redai-mcp-bridge",
+        "https://app.redai.vn/api/v1/mcp/dmcp_user_545470ede4_mt43ilaw",
+        "dmcp_eyJ3b3Jrc3BhY2VJZCI6ImMwYzkxMzk0LWE5MDAtNDkxYi1iM2Y1LTMyZDQ3NTAxNzk4NCIsImJhc2VJZCI6ImQ1NzQ2OGVhLWNmZTItNDhiMS1iMTgxLTEwZGVhZTlkOTUxMiIsInJhbmRvbSI6IjIyOTJiYzg3MmExZjQ2N2QyYjNhMDcyMTZkNDM2MzcxYmM1NDc3MDY3M2ZiMmY1NiJ9"
+      ]
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "manifestVersion": "1.0.0",
+  "name": "Quản lý công việc",
+  "description": null,
+  "status": "DRAFT",
+  "type": "USER",
+  "themeConfig": null,
+  "headConfig": null,
+  "metadata": null,
+  "themeMode": "LIGHT",
+  "headerVisible": true,
+  "allowThemeToggle": true,
+  "entryRoute": "/",
+  "pageCount": 1,
+  "variables": {},
+  "pluginKey": null,
+  "packageName": null,
+  "version": "1.0.0",
+  "tags": []
+}
